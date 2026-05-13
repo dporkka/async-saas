@@ -18,7 +18,7 @@
     "highlight.js": "^11.9.0",
     "lodash": "^4.17.21",
     "marked": "^11.0.0",
-    "mongoose": "^8.0.2",
+    "mongoose": "^8.22.1",
     "node-fetch": "2.6.1",
     "passport": "^0.7.0",
     "passport-google-oauth": "^2.0.0",
